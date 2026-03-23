@@ -6,6 +6,7 @@ import "channels"
 /**
  * Apple-style mega menu (desktop only).
  * Works with Turbo: uses turbo:load.
+ * Commemt
  */
 function initAppleMegaNav() {
   const nav = document.querySelector('.apple-navbar[data-apple-mega="true"]')
