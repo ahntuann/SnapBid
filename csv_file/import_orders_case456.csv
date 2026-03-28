@@ -1,0 +1,4 @@
+id,listing_id,buyer_id,kind,status,price,total,recipient_name,recipient_phone,shipping_address,buyer_marked_paid_at,admin_confirmed_paid_at,created_at,updated_at
+604,504,170,0,1,350000,350000,"Tran Minh Quan","0911222333","Cau Giay, Ha Noi","2025-03-19 21:05:00","2025-03-19 21:35:00","2025-03-19 20:10:00","2025-03-19 21:35:00"
+605,505,120,0,1,290000,290000,"Le Phuong Linh","0909888777","Hai Chau, Da Nang","2025-03-20 21:00:00","2025-03-20 21:25:00","2025-03-20 20:12:00","2025-03-20 21:25:00"
+606,506,160,0,1,370000,370000,"Hoang Van Duc","0933444555","Ninh Kieu, Can Tho","2025-03-21 21:20:00","2025-03-21 21:50:00","2025-03-21 20:14:00","2025-03-21 21:50:00"

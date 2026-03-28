@@ -1,0 +1,4 @@
+id,listing_id,buyer_id,kind,status,price,total,recipient_name,recipient_phone,shipping_address,buyer_marked_paid_at,admin_confirmed_paid_at,created_at,updated_at
+610,510,150,0,1,250000,250000,"Pham Thi Nga","0912638475","Go Vap, Ho Chi Minh","2025-03-07 09:10:00","2025-03-07 09:40:00","2025-03-06 20:10:00","2025-03-07 09:40:00"
+611,511,170,0,1,350000,350000,"Tran Minh Quan","0981745263","Ha Dong, Ha Noi","2025-03-07 10:15:00","2025-03-07 10:45:00","2025-03-06 21:10:00","2025-03-07 10:45:00"
+612,512,193,0,1,800000,800000,"Ngo Thi Huong","0937462815","Thu Dau Mot, Binh Duong","2025-03-06 08:55:00","2025-03-06 09:20:00","2025-03-05 20:10:00","2025-03-06 09:20:00"

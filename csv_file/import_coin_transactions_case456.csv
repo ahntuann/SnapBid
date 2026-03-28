@@ -1,0 +1,12 @@
+id,user_id,amount,balance_after,transaction_type,description,subject_type,subject_id,created_at,updated_at
+5010,80,-45,155,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #504","Listing",504,"2025-03-19 09:00:00","2025-03-19 09:00:00"
+5011,136,-45,135,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #504","Listing",504,"2025-03-19 10:20:00","2025-03-19 10:20:00"
+5012,150,-45,255,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #504","Listing",504,"2025-03-19 13:10:00","2025-03-19 13:10:00"
+5013,170,-45,255,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #504","Listing",504,"2025-03-19 16:00:00","2025-03-19 16:00:00"
+5014,120,-38,262,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #505","Listing",505,"2025-03-20 15:30:00","2025-03-20 15:30:00"
+5015,193,-38,142,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #505","Listing",505,"2025-03-20 09:40:00","2025-03-20 09:40:00"
+5016,80,-50,105,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #506","Listing",506,"2025-03-21 09:10:00","2025-03-21 09:10:00"
+5017,110,-50,250,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #506","Listing",506,"2025-03-21 10:00:00","2025-03-21 10:00:00"
+5018,136,-50,85,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #506","Listing",506,"2025-03-21 11:40:00","2025-03-21 11:40:00"
+5019,193,-50,92,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #506","Listing",506,"2025-03-21 14:20:00","2025-03-21 14:20:00"
+5020,160,-50,250,2,"Phi dat gia lan dau (10% gia mua ngay) cho san pham #506","Listing",506,"2025-03-21 16:35:00","2025-03-21 16:35:00"

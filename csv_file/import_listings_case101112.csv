@@ -1,0 +1,4 @@
+id,user_id,title,condition,seller_note,status,start_price,bid_increment,buy_now_price,published_at,auction_ends_at,created_at,updated_at
+510,190,"Mu bere noname",good,"Mu bere noname form dep, de doi hang ngay.",5,100000,20000,300000,"2025-03-04 08:00:00","2025-03-06 20:00:00","2025-03-04 08:00:00","2025-03-04 08:00:00"
+511,190,"Ao so mi dai tay global work",good,"Ao so mi dai tay global work chat nhe, mac lich su.",5,150000,20000,450000,"2025-03-04 09:00:00","2025-03-06 21:00:00","2025-03-04 09:00:00","2025-03-04 09:00:00"
+512,190,"Giay luoi vero cuoio",good,"Giay luoi vero cuoio da mem, di em chan.",5,500000,50000,900000,"2025-03-03 08:00:00","2025-03-05 20:00:00","2025-03-03 08:00:00","2025-03-03 08:00:00"

@@ -1,0 +1,2 @@
+id,listing_id,buyer_id,kind,status,price,total,recipient_name,recipient_phone,shipping_address,buyer_marked_paid_at,admin_confirmed_paid_at,created_at,updated_at
+601,501,193,0,1,190000,190000,"Ngô Thị Hương","0987654321","Hà Nội, Việt Nam","2025-03-23 21:00:00","2025-03-23 21:30:00","2025-03-23 20:15:00","2025-03-23 21:30:00"
