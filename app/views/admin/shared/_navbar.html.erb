@@ -45,6 +45,12 @@
       <% end %>
     </li>
     <li>
+      <%= link_to new_admin_quick_admin_account_path,
+            class: "admin-nav-link #{"active" if controller_name == "quick_admin_accounts"}" do %>
+        <i class="bi bi-person-plus"></i> Tạo nhanh Admin
+      <% end %>
+    </li>
+    <li>
       <%= link_to admin_categories_path,
             class: "admin-nav-link #{"active" if controller_name == "categories"}" do %>
         <i class="bi bi-grid"></i> Danh mục

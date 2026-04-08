@@ -71,6 +71,7 @@ Rails.application.routes.draw do
 
   namespace :admin do
     root to: "dashboard#index"
+    resource :quick_admin_account, only: %i[new create]
     get "test_webhook", to: "dashboard#test_webhook", as: :test_webhook
     post "send_test_webhook", to: "dashboard#send_test_webhook", as: :send_test_webhook
     resources :listings, only: %i[index show] do
